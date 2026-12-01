@@ -1,0 +1,8 @@
+{
+  "appId": "com.royalxit.meteor",
+  "appName": "ROYALXIT METEOR",
+  "webDir": "www",
+  "server": {
+    "iosScheme": "https"
+  }
+}
